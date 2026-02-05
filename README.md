@@ -63,5 +63,5 @@ The project follows a **serverless architecture**, making it scalable, cost-effi
 
 ---
 
-## 📁 Project Structure
+
 
